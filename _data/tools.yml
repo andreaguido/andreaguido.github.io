@@ -1,0 +1,8 @@
+# Research software shown in the Tools section of the home page.
+# Fields: title, description, with (optional coauthors), links [{label, url, icon}]
+
+- title: "MindGraph"
+  description: "Measures causal mental models from free text. An LLM codes each open-ended answer into a directed acyclic graph over a fixed taxonomy of causes; the coder is validated against two trained human coders. Python, with an R Shiny annotation app. Prototype, MIT license."
+  links:
+    - {label: "Code", url: "https://github.com/andreaguido/mindgraph", icon: "fa-brands fa-github"}
+    - {label: "Technical appendix", url: "https://github.com/andreaguido/mindgraph/blob/main/docs/technical_appendix.pdf", icon: "fa-regular fa-file-pdf"}

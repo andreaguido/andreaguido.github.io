@@ -25,6 +25,7 @@
       <a href="#research">Research</a>
       <a href="#grants">Grants</a>
       <a href="#teaching">Teaching</a>
+      <a href="#tools">Tools</a>
       <a href="#about">About</a>
       <a href="{{ '/files/CV_Andrea_Guido.pdf' | relative_url }}" target="_blank" rel="noopener">CV</a>
     </nav>
@@ -123,7 +124,23 @@
     </div>
   </section>
 
-  <section id="about" class="section alt">
+  <section id="tools" class="section alt">
+    <div class="wrap">
+      <h2>Tools</h2>
+      <div class="cards">
+        {% for t in site.data.tools %}
+        <div class="card">
+          <h4>{{ t.title }}</h4>
+          <p>{{ t.description }}</p>
+          {% if t.with %}<p class="muted">with {{ t.with }}</p>{% endif %}
+          <div class="paper-actions">{% for l in t.links %}<a class="btn" href="{{ l.url }}" target="_blank" rel="noopener"><i class="{{ l.icon }}"></i> {{ l.label }}</a>{% endfor %}</div>
+        </div>
+        {% endfor %}
+      </div>
+    </div>
+  </section>
+
+  <section id="about" class="section">
     <div class="wrap prose">
       <h2>About</h2>
       {{ content }}
