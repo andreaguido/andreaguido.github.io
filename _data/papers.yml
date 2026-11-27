@@ -17,6 +17,24 @@
 #   abstract  plain text
 
 working_papers:
+  - key: guido_mindgraph
+    title: "MindGraph: Measuring causal mental models from text with large language models"
+    authors: [Andrea Guido]
+    year: 2026
+    note: "Technical paper"
+    pdf: /files/papers/guido-2026-mindgraph.pdf
+    topics: [beliefs, env]
+    abstract: >-
+      Causal mental models, people's beliefs about which factors produce an outcome and how those factors are
+      linked, are increasingly measured from open-ended text, but extracting them has required trained human
+      coders. This paper documents MindGraph, a workflow in which a large language model codes each text into a
+      directed acyclic graph over an a priori taxonomy of factors and is validated as a third coder against two
+      trained humans. On 60 open-ended explanations of climate change in English and French, three-way Fleiss'
+      kappa is 0.66 and 0.62 for causal links and 0.80 and 0.75 for factors, and average model–human agreement
+      exceeds human–human agreement in both languages. Agreement on factors is stable across four models;
+      agreement on links falls with the smallest. Deployed on 3,793 respondents in 14 countries, the instrument
+      separates the factors respondents name as ultimate causes from those they use as mechanisms.
+
   - key: grimalda_guido_trust
     title: "Accounting for Italy's North–South divide in trusting behaviour: Experimental evidence from Southern migrants"
     authors: [Gianluca Grimalda, Andrea Guido]
