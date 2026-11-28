@@ -35,20 +35,21 @@ working_papers:
       agreement on links falls with the smallest.
 
   - key: grimalda_guido_trust
-    title: "Accounting for Italy's North–South divide in trusting behaviour: Experimental evidence from Southern migrants"
+    title: "Do Trust Gaps Travel? Beliefs and Social Capital among Italian Migrants"
     authors: [Gianluca Grimalda, Andrea Guido]
     year: 2026
     note: "Under review"
     pdf: /files/papers/grimalda-guido-trust-migrants.pdf
     topics: [norms, beliefs]
     abstract: >-
-      Regional economic divides often persist despite free mobility, a puzzle attributed to gaps in trust
-      and cooperation preferences. We study Italy's North–South trust divide to test whether such differences
-      dissolve after migration to a higher-trust region. Using trust-game data from a Northern Italian province,
-      we compare natives, Southern migrants, and other-region migrants: Southern migrants trust 29% less than
-      natives, while other migrants are indistinguishable from them. The gap reflects both more pessimistic
-      beliefs about others' cooperation and lower trustworthiness, with beliefs playing the larger role. Trust
-      does not converge toward natives' levels with time since migration, suggesting persistent cultural traits.
+      Regional economic divides often persist despite free mobility, a puzzle attributed to regional differences
+      in social capital, such as trust and cooperation preferences. We study Italy's North–South trust divide to test
+      whether such differences dissolve after migration to a higher-trust region. Using trust-game data from a Northern
+      Italian province, we compare natives, Southern migrants, and other-region migrants: Southern migrants trust 29% less
+      than natives, while other migrants are indistinguishable from them. The gap reflects both more pessimistic beliefs
+      about others' cooperation and lower trustworthiness, with beliefs playing the larger role. Since migrants and natives
+      face the same institutions, the gap cannot stem from the institutional environment at destination. We find no
+      evidence that trust converges toward natives' levels with time since migration.
 
   - key: guido_making_information_stick
     title: "Making information stick: Goal setting and attention"
